@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d748f419_9ed1dc95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62144
+      },
+      "writtenOn": "2022-02-25T23:07:21Z",
+      "side": 1,
+      "message": "See this bot as an example https://ci.chromium.org/ui/p/fuchsia/builders/ci/clang_toolchain.ci.core.arm64-debug/b8821222691868583825/overview",
+      "revId": "e90207a97441c4364031047fa9f68b233879ca27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
