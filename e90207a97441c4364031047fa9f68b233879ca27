@@ -16,6 +16,23 @@
       "message": "See this bot as an example https://ci.chromium.org/ui/p/fuchsia/builders/ci/clang_toolchain.ci.core.arm64-debug/b8821222691868583825/overview",
       "revId": "e90207a97441c4364031047fa9f68b233879ca27",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a96f14a8_98900090",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44716
+      },
+      "writtenOn": "2022-02-25T23:09:24Z",
+      "side": 1,
+      "message": "LGTM. Could you please create a pull request in https://github.com/KhronosGroup/SPIRV-Cross ?",
+      "revId": "e90207a97441c4364031047fa9f68b233879ca27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
