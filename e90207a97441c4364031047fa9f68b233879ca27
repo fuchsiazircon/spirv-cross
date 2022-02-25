@@ -33,7 +33,24 @@
       "message": "LGTM. Could you please create a pull request in https://github.com/KhronosGroup/SPIRV-Cross ?",
       "revId": "e90207a97441c4364031047fa9f68b233879ca27",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "866e27f8_3343306b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62144
+      },
+      "writtenOn": "2022-02-25T23:19:22Z",
+      "side": 1,
+      "message": "Ahh I see, thanks.\n\nhttps://github.com/KhronosGroup/SPIRV-Cross/pull/1870",
+      "parentUuid": "a96f14a8_98900090",
+      "revId": "e90207a97441c4364031047fa9f68b233879ca27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
-  ],
-  "submitRequirementResults": []
+  ]
 }
