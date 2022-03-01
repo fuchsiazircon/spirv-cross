@@ -18,6 +18,12 @@ config("spirv_cross_public") {
   include_dirs = [ ".." ]
 
   defines = [ "SPIRV_CROSS_EXCEPTIONS_TO_ASSERTIONS" ]
+  cflags_cc = [
+    # TODO(fxbug.dev/94668)
+    "-Wno-unknown-warning-option",
+    "-Wno-unqualified-std-cast-call",
+    "-Wunknown-warning-option",
+  ]
 }
 
 source_set("spirv_cross_sources") {
@@ -63,6 +69,11 @@ source_set("spirv_cross_sources") {
       "-Wno-newline-eof",
       "-Wno-sign-compare",
       "-Wno-unused-variable",
+
+      # TODO(fxbug.dev/94668)
+      "-Wno-unknown-warning-option",
+      "-Wno-unqualified-std-cast-call",
+      "-Wunknown-warning-option",
     ]
   }
 }
