@@ -16,6 +16,24 @@
       "message": "Hey, would you happen to know how to handle the merge conflict on this one? There doesn\u0027t actually seem to be a BUILD.gn I can tweak in main; the last commit message  mentions something about a BUILD.gn migration.",
       "revId": "a1bef375c4a0b05aa511d35f729d0265323d0888",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a96a0e64_95071fe0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44716
+      },
+      "writtenOn": "2022-03-01T23:59:03Z",
+      "side": 1,
+      "message": "Please rebase the change onto https://fuchsia-review.googlesource.com/c/third_party/spirv-cross/+/652483; this will handle the merge conflict. \n\nAlso please upload the change to upstream: https://github.com/KhronosGroup/SPIRV-Cross/pull, thanks!",
+      "parentUuid": "2f30cebb_9a97f22c",
+      "revId": "a1bef375c4a0b05aa511d35f729d0265323d0888",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
