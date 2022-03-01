@@ -51,6 +51,23 @@
       "parentUuid": "a96f14a8_98900090",
       "revId": "e90207a97441c4364031047fa9f68b233879ca27",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74003e8d_30319263",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44716
+      },
+      "writtenOn": "2022-03-01T23:40:40Z",
+      "side": 1,
+      "message": "Now that the change has been landed in upstream main branch, we can cherry-pick it now. Could you please rebase it on https://fuchsia-review.googlesource.com/c/third_party/spirv-cross/+/652483 ? Thanks!",
+      "revId": "e90207a97441c4364031047fa9f68b233879ca27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
