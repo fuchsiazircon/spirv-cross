@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f30cebb_9a97f22c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62324
+      },
+      "writtenOn": "2022-03-01T23:56:18Z",
+      "side": 1,
+      "message": "Hey, would you happen to know how to handle the merge conflict on this one? There doesn\u0027t actually seem to be a BUILD.gn I can tweak in main; the last commit message  mentions something about a BUILD.gn migration.",
+      "revId": "a1bef375c4a0b05aa511d35f729d0265323d0888",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
