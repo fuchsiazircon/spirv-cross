@@ -1,9 +1,11 @@
+# Copyright 2016-2021 The Khronos Group Inc.
+# SPDX-License-Identifier: Apache-2.0
+
 *.o
 *.d
 *.txt
 /test
 /spirv-cross
-*.spv
 /obj
 /msvc/x64
 /msvc/Debug
@@ -15,5 +17,8 @@
 *.a
 *.bc
 /external
+.vs/
+*.vcxproj.user
 
 !CMakeLists.txt
+!LICENSES/*.txt
