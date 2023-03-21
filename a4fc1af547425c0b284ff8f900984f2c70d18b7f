@@ -16,6 +16,24 @@
       "message": "Thank you for fixing this #include issue!\n\nWe follow the upstream version of SPIRV-Cross when updating the Vulkan ecosystems. Would you please cherry-pick the change to the https://github.com/KhronosGroup/SPIRV-Cross upstream repository?",
       "revId": "a4fc1af547425c0b284ff8f900984f2c70d18b7f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d919e96_aa492012",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 55644
+      },
+      "writtenOn": "2023-03-21T16:23:33Z",
+      "side": 1,
+      "message": "I merged the change in the upstream:\nhttps://github.com/KhronosGroup/SPIRV-Cross/commit/763dbe14abc116744cfa385bfe6e83bc89eefd64",
+      "parentUuid": "5691edb0_72605a06",
+      "revId": "a4fc1af547425c0b284ff8f900984f2c70d18b7f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
