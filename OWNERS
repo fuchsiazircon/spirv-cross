@@ -1,2 +1,2 @@
-jjosh@google.com
-liyl@google.com
+include /src/graphics/OWNERS
+include /src/lib/vulkan/OWNERS
