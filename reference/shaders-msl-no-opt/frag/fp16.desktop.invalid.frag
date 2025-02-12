@@ -77,7 +77,7 @@ void test_conversions()
     half one = test_result();
     int a = int(one);
     uint b = uint(one);
-    bool c = (isunordered(one, half(0.0)) || one != half(0.0));
+    bool c = one != half(0.0);
     float d = float(one);
     half a2 = half(a);
     half b2 = half(b);
@@ -94,15 +94,15 @@ void test_builtins(thread half4& v4, thread half3& v3, thread half& v1)
     res = cos(v4);
     res = tan(v4);
     res = asin(v4);
-    res = precise::atan2(v4, v3.xyzz);
+    res = half(fast::atan2(v4, v3.xyzz));
     res = atan(v4);
-    res = fast::sinh(v4);
-    res = fast::cosh(v4);
-    res = precise::tanh(v4);
+    res = half(fast::sinh(v4));
+    res = half(fast::cosh(v4));
+    res = half(fast::tanh(v4));
     res = asinh(v4);
     res = acosh(v4);
     res = atanh(v4);
-    res = pow(v4, v4);
+    res = powr(v4, v4);
     res = exp(v4);
     res = log(v4);
     res = exp2(v4);
@@ -152,7 +152,7 @@ void test_builtins(thread half4& v4, thread half3& v3, thread half& v1)
     btmp = v4 > v4;
     btmp = v4 >= v4;
     btmp = v4 == v4;
-    btmp = (isunordered(v4, v4) || v4 != v4);
+    btmp = v4 != v4;
     res = dfdx(v4);
     res = dfdy(v4);
     res = dfdx(v4);
